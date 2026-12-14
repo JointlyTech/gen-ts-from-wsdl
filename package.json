@@ -31,7 +31,7 @@
     "release:major": "changelog -M && git add CHANGELOG.md && git commit -m 'docs: updated changelog' && npm version major && npm run release:common"
   },
   "dependencies": {
-    "axios": "^1.6.0",
+    "axios": "^1.21.0",
     "commander": "^11.1.0",
     "xml2js": "^0.6.2"
   },
